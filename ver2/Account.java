@@ -10,9 +10,6 @@ public class Account {
         this.balance = balance;
     }
     
-    public Account(double balance) {
-        this("Unknown", balance);
-    }
 // New Comment for balance
     public double getBalance() {
         return balance;
